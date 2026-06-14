@@ -1,0 +1,4 @@
+.medusa
+.cache
+node_modules
+*.tgz

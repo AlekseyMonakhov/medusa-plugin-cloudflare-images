@@ -1,0 +1,68 @@
+{
+  "name": "medusa-plugin-cloudflare-images",
+  "version": "0.1.0",
+  "description": "Cloudflare Images File Module Provider for Medusa v2.",
+  "license": "MIT",
+  "keywords": [
+    "medusa-plugin-integration",
+    "medusa-v2",
+    "medusa-plugin-other",
+    "medusa",
+    "medusa-plugin",
+    "cloudflare",
+    "cloudflare-images",
+    "file-provider",
+    "image-storage"
+  ],
+  "homepage": "https://github.com/AlekseyMonakhov/medusa-plugin-cloudflare-images#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AlekseyMonakhov/medusa-plugin-cloudflare-images.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AlekseyMonakhov/medusa-plugin-cloudflare-images/issues"
+  },
+  "files": [
+    ".medusa/server/src/providers",
+    "README.md"
+  ],
+  "main": "./.medusa/server/src/providers/cloudflare-images/index.js",
+  "types": "./.medusa/server/src/providers/cloudflare-images/index.d.ts",
+  "exports": {
+    "./package.json": "./package.json",
+    "./providers/*": {
+      "types": "./.medusa/server/src/providers/*/index.d.ts",
+      "default": "./.medusa/server/src/providers/*/index.js"
+    },
+    ".": {
+      "types": "./.medusa/server/src/providers/cloudflare-images/index.d.ts",
+      "default": "./.medusa/server/src/providers/cloudflare-images/index.js"
+    }
+  },
+  "scripts": {
+    "build": "medusa plugin:build",
+    "dev": "medusa plugin:develop",
+    "prepublishOnly": "medusa plugin:build"
+  },
+  "peerDependencies": {
+    "@medusajs/framework": ">=2.8.0 <3.0.0",
+    "@medusajs/medusa": ">=2.8.0 <3.0.0"
+  },
+  "devDependencies": {
+    "@medusajs/admin-shared": "2.15.5",
+    "@medusajs/cli": "2.15.5",
+    "@medusajs/framework": "2.15.5",
+    "@medusajs/medusa": "2.15.5",
+    "@swc/core": "^1.7.28",
+    "@types/node": "^20.12.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.2"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "packageManager": "pnpm@10.33.0+sha512.10568bb4a6afb58c9eb3630da90cc9516417abebd3fabbe6739f0ae795728da1491e9db5a544c76ad8eb7570f5c4bb3d6c637b2cb41bfdcdb47fa823c8649319"
+}
